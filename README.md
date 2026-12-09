@@ -15,8 +15,6 @@ I like building tools that **show their evidence** instead of just giving an opi
 
 **[Idea Reality Check](https://github.com/suhail-commits/Reality-check)**: tells you whether a product idea is worth building, and links to the real sources behind every claim. It's willing to say *"don't build this"*. Fixed rules decide the verdict; the AI only sorts the evidence and explains the result.
 
-**[WC 2027 Predictor](https://github.com/suhail-commits/worldcup-predictor)**: a private prediction game for friends with a live leaderboard. Fixtures and results load automatically, so nobody has to run it by hand.
-
 ---
 
 ### What I work with
