@@ -15,6 +15,8 @@ I like building tools that **show their evidence** instead of just giving an opi
 
 **[Idea Reality Check](https://github.com/suhail-commits/Reality-check)**: tells you whether a product idea is worth building, and links to the real sources behind every claim. It's willing to say *"don't build this"*. Fixed rules decide the verdict; the AI only sorts the evidence and explains the result.
 
+**[Meet Buddy](https://github.com/suhail-commits/meet-buddy)** *(in progress)*: a Chrome extension that gives you a live transcript during Google Meet, Zoom or Teams calls, and lets you ask quick questions about what was just said in a side panel.
+
 ---
 
 ### What I work with
